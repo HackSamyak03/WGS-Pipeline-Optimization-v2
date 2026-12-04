@@ -1,0 +1,36 @@
+# Raw datasets and reference files
+data/
+
+# Large sequencing outputs
+*.bam
+*.bai
+*.cram
+*.crai
+*.sam
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.fasta
+*.fasta.gz
+*.fa
+*.fa.gz
+*.fai
+*.dict
+*.bwt
+*.pac
+*.ann
+*.amb
+*.sa
+*.vcf
+*.vcf.gz
+*.bcf
+*.tbi
+*.csi
+
+# Workflow and temporary files
+.nextflow/
+.nextflow.log
+work/
+*.tmp
+*.temp

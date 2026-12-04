@@ -1,0 +1,36 @@
+WGS OPTIMIZATION - SOFTWARE ENVIRONMENT
+=======================================
+
+DATE:
+Thu Dec  3 14:14:13 UTC 2026
+
+OPERATING SYSTEM:
+Ubuntu 24.04.5 LTS
+
+HARDWARE:
+CPU(s):                                  14
+On-line CPU(s) list:                     0-13
+Model name:                              Intel(R) Core(TM) Ultra 7 255U
+NUMA node0 CPU(s):                       0-13
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       538Mi       5.0Gi       4.1Mi       2.2Gi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+SOFTWARE VERSIONS:
+
+Program: bwa (alignment via Burrows-Wheeler transformation)
+Version: 0.7.17-r1188
+samtools 1.19.2
+bcftools 1.19
+seqkit v2.3.0
+FastQC v0.12.1
+pigz 2.8
+git version 2.43.0
+Python 3.12.3
+openjdk version "21.0.13.1" 2026-11-17
+openjdk version "17.0.21.1" 2026-11-17
+      http://nextflow.io
+
+The Genome Analysis Toolkit (GATK) v4.7.0.0
+HTSJDK Version: 5.0.0
+Picard Version: 3.5.0
