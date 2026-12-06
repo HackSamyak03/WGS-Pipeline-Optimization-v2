@@ -1,0 +1,31 @@
+[M::main_mem] load the bwa index from shared memory
+[M::process] read 66226 sequences (10000126 bp)...
+[M::process] read 33774 sequences (5099874 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 27927, 12, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (274, 366, 496)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 940)
+[M::mem_pestat] mean and std.dev: (397.02, 161.42)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 1162)
+[M::mem_pestat] analyzing insert size distribution for orientation RF...
+[M::mem_pestat] (25, 50, 75) percentile: (16, 41, 167)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 469)
+[M::mem_pestat] mean and std.dev: (43.50, 44.68)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 620)
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_pestat] skip orientation RF
+[M::mem_process_seqs] Processed 66226 reads in 41.895 CPU sec, 24.484 real sec
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 14188, 6, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (275, 367, 496)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 938)
+[M::mem_pestat] mean and std.dev: (397.99, 161.03)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 1159)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 33774 reads in 19.099 CPU sec, 9.539 real sec
+[main] Version: 0.7.17-r1188
+[main] CMD: bwa mem -v 3 -K 10000000 -t 2 data/reference/Homo_sapiens.GRCh38.dna.primary_assembly.fa data/HG002/chunks_2/pilot_R1.part_001.fastq.gz data/HG002/chunks_2/pilot_R2.part_001.fastq.gz
+[main] Real time: 34.152 sec; CPU: 61.120 sec

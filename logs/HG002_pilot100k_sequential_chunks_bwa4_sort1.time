@@ -1,0 +1,42 @@
+	Command being timed: "bash -c
+set -euo pipefail
+
+for i in 001 002; do
+
+    echo "Starting chunk $i"
+
+    bwa mem -K 10000000 -t 4 \
+    data/reference/Homo_sapiens.GRCh38.dna.primary_assembly.fa \
+    data/HG002/chunks_2/pilot_R1.part_${i}.fastq.gz \
+    data/HG002/chunks_2/pilot_R2.part_${i}.fastq.gz \
+    2> logs/HG002_pilot100k_chunk${i}_bwa4.log |
+    samtools sort -@ 1 -m 1G \
+    -T /tmp/HG002_pilot100k_chunk${i} \
+    -o results/alignment/HG002_pilot100k_chunk${i}_bwa4_sort1.bam -
+
+    echo "Chunk $i completed"
+
+done
+"
+	User time (seconds): 103.44
+	System time (seconds): 9.80
+	Percent of CPU this job got: 298%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5428404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 81704
+	Minor (reclaiming a frame) page faults: 2739374
+	Voluntary context switches: 88328
+	Involuntary context switches: 1144
+	Swaps: 0
+	File system inputs: 21869656
+	File system outputs: 37536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

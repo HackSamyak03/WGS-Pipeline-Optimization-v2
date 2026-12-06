@@ -1,0 +1,34 @@
+	Command being timed: "bash -c
+set -o pipefail
+
+bwa mem -K 10000000 -t 4 \
+data/reference/Homo_sapiens.GRCh38.dna.primary_assembly.fa \
+data/HG002/pilot_100k/pilot_R1.fastq.gz \
+data/HG002/pilot_100k/pilot_R2.fastq.gz \
+2> logs/HG002_pilot100k_single_bwa4.log |
+samtools sort -@ 1 -m 1G \
+-T /tmp/HG002_pilot100k_single \
+-o results/alignment/HG002_pilot100k_single_bwa4_sort1.bam -
+"
+	User time (seconds): 107.45
+	System time (seconds): 5.29
+	Percent of CPU this job got: 348%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5453104
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 23
+	Minor (reclaiming a frame) page faults: 1387238
+	Voluntary context switches: 7878
+	Involuntary context switches: 288
+	Swaps: 0
+	File system inputs: 10638088
+	File system outputs: 37008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

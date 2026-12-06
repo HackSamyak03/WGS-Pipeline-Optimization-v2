@@ -1,0 +1,26 @@
+[M::main_mem] load the bwa index from shared memory
+[M::process] read 66226 sequences (10000126 bp)...
+[M::process] read 33774 sequences (5099874 bp)...
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (0, 27864, 3, 1)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (274, 368, 502)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 958)
+[M::mem_pestat] mean and std.dev: (400.64, 164.97)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 1186)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 66226 reads in 42.474 CPU sec, 24.756 real sec
+[M::mem_pestat] # candidate unique pairs for (FF, FR, RF, RR): (1, 14276, 6, 0)
+[M::mem_pestat] skip orientation FF as there are not enough pairs
+[M::mem_pestat] analyzing insert size distribution for orientation FR...
+[M::mem_pestat] (25, 50, 75) percentile: (275, 367, 499)
+[M::mem_pestat] low and high boundaries for computing mean and std.dev: (1, 947)
+[M::mem_pestat] mean and std.dev: (398.12, 161.98)
+[M::mem_pestat] low and high boundaries for proper pairs: (1, 1171)
+[M::mem_pestat] skip orientation RF as there are not enough pairs
+[M::mem_pestat] skip orientation RR as there are not enough pairs
+[M::mem_process_seqs] Processed 33774 reads in 18.520 CPU sec, 9.260 real sec
+[main] Version: 0.7.17-r1188
+[main] CMD: bwa mem -v 3 -K 10000000 -t 2 data/reference/Homo_sapiens.GRCh38.dna.primary_assembly.fa data/HG002/chunks_2/pilot_R1.part_002.fastq.gz data/HG002/chunks_2/pilot_R2.part_002.fastq.gz
+[main] Real time: 34.148 sec; CPU: 61.122 sec
