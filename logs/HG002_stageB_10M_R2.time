@@ -1,0 +1,28 @@
+	Command being timed: "bash -c
+curl -fLsS "$1" 2>"$3" |
+gzip -dc 2>/dev/null |
+head -n 40000000 |
+gzip -c > "$2"
+ _ https://storage.googleapis.com/brain-genomics-public/research/sequencing/fastq/hiseqx/wgs_pcr_free/30x/HG002.hiseqx.pcr-free.30x.R2.fastq.gz data/HG002/stageB_10M/HG002_10M_R2.fastq.gz logs/HG002_stageB_R2_curl.log"
+	User time (seconds): 354.89
+	System time (seconds): 12.02
+	Percent of CPU this job got: 106%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:45.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 20980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 36
+	Minor (reclaiming a frame) page faults: 3684
+	Voluntary context switches: 268965
+	Involuntary context switches: 743
+	Swaps: 0
+	File system inputs: 29560
+	File system outputs: 2049208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
